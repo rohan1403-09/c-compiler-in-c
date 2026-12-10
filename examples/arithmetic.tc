@@ -1,0 +1,8 @@
+// Variables, arithmetic precedence, and print.
+int main() {
+    int base = 6;
+    int factor = 7;
+    int answer = base * factor;
+    print(answer);
+    return 0;
+}
